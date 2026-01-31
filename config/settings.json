@@ -1,0 +1,16 @@
+{
+    "mock_mode": false,
+    "pins": {
+        "preset_1": 23,
+        "preset_2": 27,
+        "preset_3": 22,
+        "preset_4": 17
+    },
+    "automation": {
+        "sit_duration_minutes": 15,
+        "stand_duration_minutes": 15,
+        "sit_preset": 1,
+        "stand_preset": 4
+    },
+    "button_press_duration_ms": 500
+}
